@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>¿Quieres salir conmigo?</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <h1>
+        ¿Quieres salir conmigo? ❤️
+    </h1>
+
+    <img src="{{ url_for('static',
+             filename='pareja.gif') }}">
+
+    <p id="mensaje">
+        Prometo que la pasaremos genial 😊
+    </p>
+
+    <button id="si">
+        Sí ❤️
+    </button>
+
+    <button id="no">
+        No 😒
+    </button>
+
+</div>
+
+<script src="{{ url_for('static',
+         filename='script.js') }}">
+</script>
+
+</body>
+</html>

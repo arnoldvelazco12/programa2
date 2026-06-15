@@ -1,0 +1,148 @@
+body{
+
+    background:#ffe6f0;
+
+    text-align:center;
+
+    font-family:Arial;
+
+    margin-top:50px;
+}
+
+h1{
+    color:#ff1493;
+}
+
+img{
+    width:250px;
+}
+
+button{
+
+    padding:15px 30px;
+
+    font-size:20px;
+
+    margin:10px;
+
+    border:none;
+
+    border-radius:10px;
+}
+
+#si{
+    background:green;
+    color:white;
+}
+
+#no{
+    background:red;
+    color:white;
+
+    position:absolute;
+}
+.final{
+    text-align:center;
+    animation:zoom 1s ease;
+}
+
+.final img{
+    width:300px;
+    margin-top:20px;
+    border-radius:15px;
+}
+
+.corazones{
+    font-size:40px;
+    animation:flotar 1s infinite alternate;
+}
+
+@keyframes zoom{
+    from{
+        opacity:0;
+        transform:scale(0.5);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+@keyframes flotar{
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-15px);
+    }
+}
+.final{
+    text-align:center;
+    animation:zoom 1s ease;
+    position:relative;
+    z-index:2;
+}
+
+.final img{
+    width:320px;
+    margin-top:20px;
+    border-radius:15px;
+}
+
+.final h1{
+    color:#ff1493;
+}
+
+.final h2{
+    color:#d63384;
+}
+
+.final h3{
+    color:#6f42c1;
+}
+
+@keyframes zoom{
+
+    from{
+        opacity:0;
+        transform:scale(0.5);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+
+.corazon{
+
+    position:fixed;
+
+    bottom:-50px;
+
+    animation:subir 6s linear forwards;
+
+    z-index:1;
+
+    pointer-events:none;
+
+}
+
+@keyframes subir{
+
+    from{
+        transform:
+            translateY(0)
+            rotate(0deg);
+    }
+
+    to{
+        transform:
+            translateY(-120vh)
+            rotate(360deg);
+    }
+
+}
